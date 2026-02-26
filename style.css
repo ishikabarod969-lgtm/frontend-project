@@ -1,0 +1,119 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    overflow: scroll;
+    overflow-x: hidden;
+
+}
+
+::-webkit-scrollbar {
+    width: 0px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: khaki;
+}
+
+.main {
+    border-bottom: 1px solid black;
+}
+
+.nav-item {
+    margin-left: 40px;
+}
+
+
+.heading {
+
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.container {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+
+
+
+.button {
+    height: 50px;
+    width: 30%;
+    border: 2px solid black;
+    margin-left: 10%;
+    background-color: black;
+}
+
+.word {
+    margin-left: 100px;
+    font-family: "playflair display";
+    font-style: italic;
+    font-weight: bold;
+}
+
+.words {
+    margin-right: 10px;
+}
+
+.footer{
+    display: flex;
+   justify-content: center;
+
+}
+.ishika{
+    border-top: 1px solid black;
+}
+.buttonn{
+    border: 1px solid black;
+    height: 30px;
+    width: 200px;
+    margin-left: 500px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+}
+body{
+    margin:0;
+    padding:0;
+    overflow-x:hidden;
+}
+
+/* Hero Section */
+.hero-section{
+    height:100vh;
+    position:relative;
+}
+
+.carousel-item img{
+    height:100vh;
+    object-fit:cover;
+}
+
+/* Circle Text */
+.circle-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-weight:bold;
+    color:white;
+    font-size:14px;
+    letter-spacing:3px;
+    border:2px solid white;
+    animation:rotate 10s linear infinite;
+}
+
+@keyframes rotate{
+    from{transform:translate(-50%,-50%) rotate(0deg);}
+    to{transform:translate(-50%,-50%) rotate(360deg);}
+}

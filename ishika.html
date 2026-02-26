@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>   
+     .zoom-container {
+        width: 200px;
+        height: 150px;
+        overflow: hidden;
+        position:relative;
+    }
+    .zoom-image {
+        transition: transform 0.3s ease;
+    }
+    .zoom-container:hover .zoom-image {
+        transform: scale(1.2);
+    }</style>
+</head>
+
+<body>
+        <div class="zoom-container">
+        <img src="image/cat-item1.jpg" alt="Image" class="zoom-image img-fluid">
+    </div>
+</body>
+</html>
